@@ -1,5 +1,7 @@
 Welcome to the gamsmemory wiki!
 
+# GAMS Memory Analysis Tool
+
 # Purpose
 
 To identify a ranked list of GAMS items (parameters, variables, equations, sets) from highest to lowest memory occupation
