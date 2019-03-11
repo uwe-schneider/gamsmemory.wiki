@@ -6,13 +6,10 @@ Welcome to the gamsmemory wiki!
 
 ## Description
 
-To identify a ranked list of GAMS items (parameters, variables, equations, sets) from highest to lowest memory occupation
-
+This GAMS add-on ranks GAMS items (parameters, variables, equations, sets) from highest to lowest memory occupation.
 This information can be used to check whether parameters, equations, variables are conditioned correctly.
-
 It can also help in deciding whether to kill GAMS items. 
 
-In the near future, I will automate the usage of this and make the output more user-friendly.
 
 ## General Instructions
 
