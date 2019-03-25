@@ -18,15 +18,21 @@ It can also help in deciding whether to kill GAMS items.
 `option dmpsym;` 
 
 in a location within a GAMS program where you want to create a memory ranking
+
 2. run the associated GAMS program
+
 3. copy this file ([0_memory.gms](https://raw.githubusercontent.com/uwe-schneider/gamsmemory/master/0_memory.gms)) to your GAMS project and open it in editor, i.e. in GAMSIDE
+
 4. enter/replace the correct name in the following statement 
 
 `$setglobal list_file_name <filename stem>`
 
 where filename stem refers to the name of the file (without extension) which was run in 2.
+
 5. run 0_memory.gms
+
 6. open 0_memory.lst and search for the displayed parameters
+
 
 ## Revision notes
 * 1/23/2015: fixed bug that occured when the program was used on a gams file that did not contain at least one instance of all four gams types (sets, parameters, variables, equations).
