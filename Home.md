@@ -13,11 +13,9 @@ It can also help in deciding whether to kill GAMS items.
 
 ## General Instructions
 
-1. insert 
+1. insert the following statement within a GAMS program; i.e. where you want to create a memory ranking
 
 `option dmpsym;` 
-
-in a location within a GAMS program where you want to create a memory ranking
 
 2. run the associated GAMS program
 
