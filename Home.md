@@ -2,6 +2,9 @@ Welcome to the gamsmemory wiki!
 
 # GAMS Memory Analysis Tool
 
+* [Description](https://github.com/uwe-schneider/gamsmemory/wiki#description)
+* [General Instructions](https://github.com/uwe-schneider/gamsmemory/wiki#general-instructions)
+
 ***
 
 Other GAMS interfaces
@@ -39,9 +42,6 @@ where filename stem refers to the name of the file (without extension) which was
 6. open 0_memory.lst and search for the displayed parameters
 
 
-## Revision notes
-* 1/23/2015: fixed bug that occured when the program was used on a gams file that did not contain at least one instance of all four gams types (sets, parameters, variables, equations).
-* 2/6/2015: fixed bug that occured when the size of a GAMS symbol was so large that in the output of dmpsym the columns for DIM-OK  and LENGTH did not leave a space inbetween. 
 
 
  
