@@ -29,7 +29,7 @@ It can also help in deciding whether to kill GAMS items.
 
 2. run the associated GAMS program
 
-3. copy this file ([0_memory.gms](https://raw.githubusercontent.com/uwe-schneider/gamsmemory/master/0_memory.gms)) to your GAMS project and open it in editor, i.e. in GAMSIDE
+3. copy this file ([0_memory.gms](https://raw.githubusercontent.com/uwe-schneider/gamsmemory/master/0_memory.gms)) to your GAMS project and open it in editor, i.e. in GAMS Studio or GAMSIDE
 
 4. enter/replace the correct name in the following statement 
 
